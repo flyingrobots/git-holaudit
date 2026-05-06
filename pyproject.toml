@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "git-holaudit"
+version = "0.1.0"
+description = "Audit state-preserving provenance defects in Git history."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [
+  { name = "James Ross" }
+]
+keywords = [
+  "git",
+  "provenance",
+  "audit",
+  "supply-chain",
+  "observer-geometry",
+  "witness-debt"
+]
+classifiers = [
+  "Development Status :: 2 - Pre-Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Software Development :: Version Control :: Git"
+]
+dependencies = []
+
+[project.scripts]
+git-holaudit = "holaudit.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/flyingrobots/git-holaudit"
+Repository = "https://github.com/flyingrobots/git-holaudit"
+Issues = "https://github.com/flyingrobots/git-holaudit/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]

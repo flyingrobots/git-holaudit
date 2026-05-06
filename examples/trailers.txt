@@ -1,0 +1,9 @@
+Original-Commit: 9ac42e1
+Original-Path: src/security/auth.rs
+Original-Line-Range: 117-117
+HolAudit-Origin: 9ac42e1:src/security/auth.rs:117-117
+HolAudit-Compression: squash
+HolAudit-Declared-Loss: signature
+HolAudit-Reason: squashed security-fix branch during release cleanup
+Reviewed-By: Bob
+Reviewed-Range: 9ac42e1..e11ab07
